@@ -127,7 +127,7 @@
 
 **Дипломная работа в ИТМО** · Изучил цены предложения квартир в Петербурге по **17 043 объявлениям** и **71 188 обращениям жителей**. Обучил модель LightGBM и с помощью SHAP разобрал вклад отдельных факторов.
 
-<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-activity.svg"><source media="(max-width: 755px)" srcset="assets/ru-narrow-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-activity.svg"><img src="assets/ru-activity.svg" alt="С 1 января по 24 декабря 2026 года — 3 586 вкладов. Рекордная серия — 181 день." width="100%"></picture>
+<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-activity.svg"><source media="(max-width: 755px)" srcset="assets/ru-narrow-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-activity.svg"><img src="assets/ru-activity.svg" alt="С 1 января по 24 декабря 2026 года — 3 587 вкладов. Рекордная серия — 181 день." width="100%"></picture>
 
 <details>
 <summary><strong>Опыт, образование и жизнь университета</strong></summary>
