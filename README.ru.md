@@ -1,141 +1,148 @@
-<p><a href="https://github.com/MaximIgitov"><img src="https://img.shields.io/badge/English-0969DA?style=for-the-badge" alt="English"></a> &nbsp; <a href="https://t.me/MaksIgitov"><img src="https://img.shields.io/badge/ОТКРЫТ_К_ПРЕДЛОЖЕНИЯМ-0F766E?style=flat-square" alt="Открыт к предложениям"></a></p>
+<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-identity.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-identity.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-identity.png"><img src="assets/ru-identity.png" alt="Максим Игитов" width="100%"></picture>
 
-# Максим Игитов
+Вывожу AI-продукты на рынок. В **Т-Банке** автоматизирую миграцию Java-проектов. В **ИТМО** исследую, как расположение квартиры влияет на её цену.
 
-Создаю ИИ-продукты, занимаюсь исследованиями и участвую в хакатонах.<br>
-Основатель **[GOJI Studio](https://goji.studio/)** и **[Eval Tech](https://estate-valuation-test.tech/)**. Санкт-Петербург.
+[Telegram](https://t.me/MaksIgitov)  ·  [Почта](mailto:mdigitov@itmo.ru)  ·  [Kaggle](https://www.kaggle.com/maxigitov)  ·  [English](https://github.com/MaximIgitov)
 
-**[Telegram ↗︎](https://t.me/MaksIgitov)** &nbsp; / &nbsp; **[Почта ↗︎](mailto:mdigitov@itmo.ru)** &nbsp; / &nbsp; [Kaggle ↗︎](https://www.kaggle.com/maxigitov)
+<a href="https://estate-valuation-test.tech/"><picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-eval.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-eval.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-eval.png"><img src="assets/ru-eval.png" alt="Eval Tech — Показывает, как район и окружение влияют на оценку квартиры." width="100%"></picture></a>
 
-<table width="100%">
-<tr>
-<td width="300" valign="top">
-<h1>20+</h1>
-<strong>Призовых мест</strong><br>
-<sub>Хакатоны и кейс-чемпионаты</sub>
-</td>
-<td width="300" valign="top">
-<h1>1-е</h1>
-<strong>Cup IT 2025</strong><br>
-<sub>Аналитика данных</sub>
-</td>
-<td width="300" valign="top">
-<h1>2026</h1>
-<strong>Лучший выпускник ИТМО</strong><br>
-<sub>Предпринимательская деятельность</sub>
-</td>
-</tr>
-</table>
+<a href="https://goji-crm.ru/"><picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-crm.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-crm.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-crm.png"><img src="assets/ru-crm.png" alt="ИИ-СРМ — Находит договорённости в звонках и переписке с клиентом." width="100%"></picture></a>
 
-### Опыт
+<a href="https://mylistok.ru/"><picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-listok.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-listok.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-listok.png"><img src="assets/ru-listok.png" alt="Листок — Доска, расписание и домашние задания для репетитора." width="100%"></picture></a>
 
-<table width="100%">
-<tr>
-<td width="24%" valign="top"><sub>МАЙ 2025 — НАСТОЯЩЕЕ ВРЕМЯ</sub></td>
-<td><strong>Т-Банк · Research ML</strong><br>Успешно работал над инструментом автоматической миграции Java-проектов.</td>
-</tr>
-<tr>
-<td valign="top"><sub>УНИВЕРСИТЕТ ИТМО</sub></td>
-<td><strong>НИРМА · Research ML</strong><br>Объяснимые модели оценки недвижимости: вклад характеристик квартиры, расположения и городской среды в цену.</td>
-</tr>
-</table>
+<a href="https://direct.yurco.tech/app"><picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-yura.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-yura.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-yura.png"><img src="assets/ru-yura.png" alt="Юра — Сравнивает договоры и даёт ссылки на нормы права." width="100%"></picture></a>
 
-### Продукты и компании
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://estate-valuation-test.tech/">Eval Tech ↗︎</a></h3>
-<p>Оценка недвижимости на основе объявлений, геоданных и данных о городской среде. Показывает, из чего складывается цена.</p>
-<p><strong>Контракты</strong> с крупной финансовой компанией и группой компаний в недвижимости. <a href="https://valor.aksion.es/">Пилот в Испании ↗︎</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://goji.studio/">GOJI Studio ↗︎</a></h3>
-<p>Разработка и внедрение ИИ для продаж, найма и работы с документами. От прототипа до использования в повседневной работе компании.</p>
-<p><strong>Контракты</strong> с компаниями из ритейла и здравоохранения.</p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3><a href="https://yurco.tech/">Юра ↗︎</a></h3>
-<p>Правовой помощник: чат по подключённым источникам, поиск норм, сравнение документов и подготовка ответов со ссылками.</p>
-<p><strong>Платящие пользователи</strong> и пилот в юридической фирме.</p>
-</td>
-<td valign="top">
-<h3><a href="https://leon-it.tech/">Leon IT ↗︎</a></h3>
-<p>Асинхронные видеоинтервью с ИИ. Рекрутер получает структурированный отчёт с оценками по критериям и их обоснованием.</p>
-<p><strong>Пилоты</strong> в ИТ-компаниях и банке.</p>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3><a href="https://skrepka.pw/">Скрепка ↗︎</a></h3>
-<p>Тренировка звонков и переговоров с ИИ-клиентом: практика для менеджеров по продажам и разбор ошибок после разговора.</p>
-<p><strong>Пилоты</strong> в группе компаний в недвижимости и ИТ-компании.</p>
-</td>
-<td valign="top">
-<h3><a href="https://pulsar-tg.ru/">Пульсар ↗︎</a></h3>
-<p>Находит в Telegram-чатах сообщения, в которых люди ищут услуги, и передаёт подходящие запросы бизнесу.</p>
-<p><strong>Действующие клиенты.</strong></p>
-</td>
-</tr>
-</table>
-
-### Достижения
-
-**Стипендии и награды** · Т-Банк (2024), Selectel (2025), «Альфа-Будущее» (2025), победитель «ВТБ Лиги» (2025).
-
-**Наука** · Лучший доклад молодого учёного на XIV КМУ ИТМО (2025); лучший постер SBAS (2025).
-
-**Выступления** · Podlodka Java Crew (2025).
+<a href="https://leon-it.tech/"><picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-leon.png"><source media="(max-width: 755px)" srcset="assets/ru-narrow-leon.png"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-leon.png"><img src="assets/ru-leon.png" alt="Leon IT — Объясняет оценку кандидата на примерах из видеоинтервью." width="100%"></picture></a>
 
 <details>
-<summary><strong>Все хакатоны и соревнования · 2022–2026</strong></summary>
+<summary><strong>Ещё проекты</strong></summary>
 
-| Дата | Соревнование | Результат |
-| :--- | :--- | :--- |
-| 04.2026 | AI Business Hack · LLM-бот для сервис-деска | **2-е место** |
-| 01.2026 | Мегашкола ИТМО · «Искусственный интеллект» | **Призёр** |
-| 12.2025 | AI for Finance Hack | **2-е место** |
-| 04.2025 | Changellenge Cup IT · «Аналитика данных» | **1-е место** |
-| 2025 | «Здоровая олимпиада» ТС «Пятёрочка» | **Победитель и призёр** |
-| 12.2024 | Changellenge Cup Moscow | **3-е место + High Quality Awards** |
-| 12.2024 | Alfa Hack · AutoML | **3-е место** |
-| 10.2024 | «О! Хакатон» (Островок) · «Тегирование тарифов» | **Лауреат** |
-| 09.2024 | RLT.Hack | **3-е место** |
-| 06.2024 | Кейс-чемпионат «ИТМО × Контур» | **2-е место** |
-| 05.2024 | X5 Tech AI Hack · Детекция галлюцинаций | **Финалист + «Лучшая защита»** |
-| 04.2024 | Changellenge Cup Russia | **Финалист** |
-| 04.2024 | Changellenge Cup IT · «Аналитика данных» | **2-е место + «Самая слаженная командная работа»** |
-| 04.2024 | DubnaTECH · Биллинг для ТМПК | **Диплом II степени** |
-| 02.2024 | Selectel Hackathon | **Финалист** |
-| 2024 | Alfa Case Camp | Участник |
-| 11.2023 | Урбатон | **2-е место** |
-| 09–11.2023 | Хакатон FINOPOLIS.365 · ИИ и МО; выставка прототипов · Оценка залогового имущества | **Финалист хакатона**; участник выставки |
-| 05.2023 | Кейс-чемпионат Петра Великого · Кейс «Магнита» | **Финалист** |
-| 04.2023 | Changellenge Cup IT · Продуктовая секция | **High Quality Awards** |
-| 11.2022 | Baltika Breweries Case · ИТМО | **2-е место** |
+В **[GOJI Studio](https://goji.studio/)** мы внедряем ИИ в продажи, найм и работу с документами.
+
+- **[Скрепка](https://skrepka.pw/)** помогает менеджерам отработать звонок с ИИ-клиентом и разобрать ошибки после разговора.
+- **[Пульсар](https://pulsar-tg.ru/)** находит запросы на услуги в Telegram-чатах и пересылает подходящие сообщения компаниям. [Как появился «Пульсар»](https://www.pulsar-tg.ru/about).
+- **[Компас](https://kommpas.ru/)** во время звонка подсказывает менеджеру ответы из базы знаний компании.
 
 </details>
 
-### Образование и исследования
+<details>
+<summary><strong>Клиенты и пилоты</strong></summary>
 
-**Университет ИТМО** · Магистратура «Искусственный интеллект», 2026–2028 · Бакалавриат «Бизнес-информатика», 2022–2026.
+- У **Eval Tech** есть контракты с финансовой компанией и группой компаний в сфере недвижимости.
+- У **«Юры»** есть платящие пользователи и пилот в юридической фирме.
+- **Leon IT** проводил пилоты с ИТ-компаниями и банком.
+- **GOJI Studio** работает с компаниями из ритейла и здравоохранения.
+- **«Скрепку»** тестировали в группе компаний в сфере недвижимости и в ИТ-компании.
 
-В бакалаврской ВКР исследовал цены предложения квартир Санкт-Петербурга на основе **17 043 объявлений** и **71 188 обращений горожан**. LightGBM, SHAP, геопространственные признаки и пространственная валидация.
+</details>
 
-### Открытый код
+## Выступления и награды
 
-| Репозиторий | Что внутри |
-| :--- | :--- |
-| **[Agent Hub ↗︎](https://github.com/MaximIgitov/agent_hub)** | GitHub Issue → Pull Request → CI → независимое ревью. Python, FastAPI, GitHub Actions. |
-| **[Cup IT 2025 ↗︎](https://github.com/MaximIgitov/cup_it_25)** | Наше решение, победившее в «Аналитике данных»: анализ медицинских платежей и прогнозирование с SARIMA и Prophet. |
-| **[Hallucination Detection ↗︎](https://github.com/MaximIgitov/SlovarikDB_Hallucination_Detection)** | Командное решение X5 Tech AI Hack: DeBERTa и проверка фактов с помощью LLM. Форк командного репозитория. |
-| **[Cup IT 2024 ↗︎](https://github.com/MaximIgitov/cup_it_24)** | Наше решение для поиска аномалий во временных рядах, 2-е место. |
+**[Победитель конкурса на стипендию Правительства РФ](https://xn--d1abicxkmi7j.xn--p1ai/api/news/documents/e9cec64e-3c61-44d1-ae56-85fddc5c3122#page=721)** · 2026/27 учебный год
+
+**[Лучший выпускник ИТМО 2026](https://alumni.itmo.ru/thebestalumni#popup:igitov)** · Предпринимательская деятельность<br>
+В заявке описал путь от прототипа Eval Tech до первых клиентов и запуск GOJI Studio.
+
+**Podlodka Java Crew** · 21 ноября 2025<br>
+Показал, как мы в Т‑Банке автоматизируем обновление Java и Spring.<br>
+[Доклад на YouTube](https://www.youtube.com/watch?v=oHIPNO9V_2U) · [Программа](https://podlodka.io/javacrew_7#rec1684002961)
+
+<details>
+<summary><strong>Другие стипендии, гранты и олимпиады</strong></summary>
+
+- **2025** · Победитель стипендиальных конкурсов [«Альфа-Будущее»](https://alfabank.servicecdn.ru/site-upload/d0/3c/11483/alfafuture_scholarships_list_of_recommended_applicants221025.pdf#page=55) и Selectel Career Wave.
+- **2025** · Победитель конкурса «ВТБ Лига», призёр программы «Именные гранты ВТБ» (топ-250).
+- **2024** · [Победитель стипендиальной программы Т-Банка](https://news.itmo.ru/ru/news/13895/).
+- **Школьные олимпиады** · Диплом I степени по математике на Открытой олимпиаде ИТМО и II степени по обществознанию на олимпиаде РАНХиГС.
+
+</details>
+
+## Хакатоны и кейс-чемпионаты
+
+За время бакалавриата занял **более 20 призовых мест**. На FINOPOLIS.365 мы сделали прототип сервиса оценки недвижимости, из которого вырос Eval Tech.
+
+### 2026
+
+- апр · AI Business Hack · LLM-бот для сервис-деска «Балтийского Берега» · **2-е место**
+- янв · Мегашкола ИТМО · Искусственный интеллект · **Призёр**
+
+### 2025
+
+- дек · AI for Finance Hack · **2-е место**
+- апр · Changellenge Cup IT · Аналитика данных · **1-е место**
+
+<details>
+<summary><strong>Соревнования 2022–2024 годов</strong></summary>
+
+### 2024
+
+- дек · Changellenge Cup Moscow · **3-е место и High Quality Awards**
+- дек · Alfa Hack · AutoML · **3-е место**
+- окт · «О! Хакатон» от Островка · Тегирование тарифов · **Лауреат**
+- сен · RLT.Hack · Университет Росэлторг · **3-е место**
+- авг · Хакатон SMILES · Летняя школа машинного обучения Сколтеха · **Победитель в составе команды**
+- июн · Кейс-чемпионат «ИТМО × Контур» · **2-е место**
+- май · X5 Tech AI Hack · Детекция галлюцинаций · **Финалист, «Лучшая защита»**
+- апр · Changellenge Cup Russia · **Финалист**
+- апр · Changellenge Cup IT · Аналитика данных · **2-е место и «Самая слаженная командная работа»**
+- апр · DubnaTECH · Биллинг для ТМПК · **Диплом II степени**
+- фев · Selectel Hackathon · **Финалист**
+- Alfa Case Camp · Альфа-Банк · **Участник**
+
+### 2023
+
+- ноя · Урбатон · СКБ Контур · **2-е место**
+- сен–ноя · FINOPOLIS.365 · Оценка залогового имущества · **Финалист хакатона по ИИ и машинному обучению, участник выставки прототипов**
+- май · Кейс-чемпионат Петра Великого · Кейс «Магнита» · **Финалист**
+- апр · Changellenge Cup IT · Продуктовая секция · **High Quality Awards**
+
+### 2022
+
+- ноя · Baltika Breweries Case · ИТМО · **2-е место**
+
+</details>
+
+## Наука
+
+**XIV Конгресс молодых учёных ИТМО (КМУ) · 2025**<br>
+Диплом **[«За лучший доклад молодого учёного»](https://disk.yandex.ru/i/F69tY_ZH133Oiw)** за [исследование цен на жильё в Петербурге](https://studnauka.itmo.ru/assets/files/sborniki/sbornik_kmu_14_tom_2_2025_tezis.pdf#page=176).
+
+**XV КМУ ИТМО · 2026**<br>
+Два доклада о [генерации продуктовых гипотез](https://nnov.hse.ru/data/2026/05/22/212577852/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%202026.pdf#page=160) и [ценах на жильё в разных районах Петербурга](https://nnov.hse.ru/data/2026/05/22/212577852/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%202026.pdf#page=162).
+
+**Smart Business & Applied Science (SBAS)**<br>
+В 2025 году получил награду за **лучший постер**. В 2026 году представил доклад о том, как дом и район влияют на оценку квартиры.
+
+<details>
+<summary><strong>Другие доклады и научные проекты</strong></summary>
+
+- **Октябрь 2026** · [«Молодые профессионалы»](https://studnauka.itmo.ru/assets/files/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%8B%D0%B5_%D0%BF%D1%80%D0%BE%D1%84%D0%B5%D1%81%D1%81%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D1%8B_2026.pdf#page=47). Представил результаты оценки стоимости квартир в Петербурге.
+- **Январь 2026** · LV научная и учебно-методическая конференция ИТМО. Два доклада рекомендованы к публикации в «Альманахе молодых учёных ИТМО» за 2026 год. Один посвящён [объяснению прогнозов стоимости жилья](https://studnauka.itmo.ru/assets/files/%D0%90%D0%BB%D1%8C%D0%BC%D0%B0%D0%BD%D0%B0%D1%85.%20%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B%20%D0%BA%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8.pdf#page=2), второй — [поиску продуктовых гипотез в научных статьях с помощью RAG](https://studnauka.itmo.ru/assets/files/%D0%90%D0%BB%D1%8C%D0%BC%D0%B0%D0%BD%D0%B0%D1%85.%20%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D1%8B%20%D0%BA%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B8.pdf#page=7).
+- **2025–2026** · В рамках НИРМА ИТМО исследовал прозрачность алгоритмов и методы прогнозирования развития ИИ.
+- **2025** · Эксперт секции «Информатика» на конференции школьников «Открой в себе учёного».
+- **2024–2025** · Участвовал в исследовании цифрового разрыва и поведения потребителей в ИТМО.
+- **2022** · Участник конференции SMIT по математическому моделированию и ИТ в Казани.
+
+</details>
+
+**Дипломная работа в ИТМО** · Изучил цены предложения квартир в Петербурге по **17 043 объявлениям** и **71 188 обращениям жителей**. Обучил модель LightGBM и с помощью SHAP разобрал вклад отдельных факторов.
+
+<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/ru-narrow-night-activity.svg"><source media="(max-width: 755px)" srcset="assets/ru-narrow-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/ru-night-activity.svg"><img src="assets/ru-activity.svg" alt="С 1 января по 24 декабря 2026 года — 3 586 вкладов. Рекордная серия — 181 день." width="100%"></picture>
+
+<details>
+<summary><strong>Опыт, образование и жизнь университета</strong></summary>
+
+**Т-Банк** · AI Research, с июня 2025 года. Работаю над агентом для автоматической миграции Java-проектов.
+
+**Университет ИТМО** · Магистратура по ИИ (2026–2028), бакалавриат с отличием по бизнес-информатике (2022–2026).
+
+**Дополнительное образование** · В 2024 году развивал проект оценки недвижимости в программе «Стартап-сезоны» МФТИ и прошёл курс «Машинное обучение LITE» Финтех Хаба Банка России и Газпромбанка. В 2022 году окончил курс «Программирование Python» в ИТМО.
+
+**Жизнь факультета** · Выступал на днях открытых дверей ФТМИ в 2025 и 2026 годах и на встрече с первокурсниками «МУЛЬТИФТМИ» в сентябре 2026 года. В 2025 году помогал абитуриентам выбрать направление учёбы как волонтёр факультета.
+
+</details>
 
 ---
 
-**Есть идея?** Открыт к предложениям о работе, проектах и сотрудничестве.<br>
-[Написать в Telegram ↗︎](https://t.me/MaksIgitov) · [mdigitov@itmo.ru](mailto:mdigitov@itmo.ru)
-
-<!-- Референс композиции: Brittany Chiang, https://brittanychiang.com/ — компактные строки опыта и описания проектов. Адаптировано для HTML/Markdown GitHub; код и личные тексты автора не копировались. -->
+Открыт к предложениям о работе и совместных проектах.<br>
+[Telegram](https://t.me/MaksIgitov) · [mdigitov@itmo.ru](mailto:mdigitov@itmo.ru)
