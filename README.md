@@ -127,7 +127,7 @@ Won **Best Poster** in 2025. In 2026, I presented research on how apartment feat
 
 **Bachelor’s thesis at ITMO** · I studied apartment asking prices in Saint Petersburg using **17,043 listings** and **71,188 reports from residents**. I used LightGBM to estimate prices and SHAP to explain the predictions.
 
-<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/en-narrow-night-activity.svg"><source media="(max-width: 755px)" srcset="assets/en-narrow-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en-night-activity.svg"><img src="assets/en-activity.svg" alt="3,587 contributions from January 1 to December 24, 2026. Longest streak of 181 days." width="100%"></picture>
+<picture><source media="(max-width: 755px) and (prefers-color-scheme: dark)" srcset="assets/en-narrow-night-activity.svg"><source media="(max-width: 755px)" srcset="assets/en-narrow-activity.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/en-night-activity.svg"><img src="assets/en-activity.svg" alt="3,611 contributions from January 1 to December 25, 2026. Longest streak of 181 days." width="100%"></picture>
 
 <details>
 <summary><strong>Experience, education and university life</strong></summary>
